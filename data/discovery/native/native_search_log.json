@@ -1,0 +1,517 @@
+{
+  "executed_utc": "2026-10-16T14:09:48Z",
+  "window": {
+    "from": "2020-01-01",
+    "to": "2026-10-15"
+  },
+  "crossref_member_allowlist": {
+    "263": "IEEE",
+    "78": "Elsevier",
+    "297": "Springer Nature (Springer)",
+    "339": "Springer Nature (Nature)",
+    "311": "Wiley",
+    "301": "Taylor & Francis",
+    "98": "Hindawi (Wiley archive)"
+  },
+  "records_per_source": {
+    "openalex": 423,
+    "crossref": 2400,
+    "crossref_title": 2400,
+    "arxiv": 86,
+    "openaire": 124,
+    "pubmed": 47
+  },
+  "queries": [
+    {
+      "source": "openalex",
+      "query_id": "OA01",
+      "query": "(fpga OR \"field programmable gate array\" OR \"field-programmable gate array\" OR zynq OR \"soc fpga\" OR \"reconfigurable hardware\" OR \"reconfigurable computing\") AND (\"mobile robot\" OR \"mobile robots\" OR \"differential drive\" OR \"differential-drive\" OR \"wheeled robot\" OR \"ground vehicle\" OR ugv)",
+      "request_url": "https://api.openalex.org/works",
+      "http_status": 200,
+      "records_returned": 76,
+      "message": "api_reported_total=76",
+      "executed_utc": "2026-10-16T13:55:20Z"
+    },
+    {
+      "source": "openalex",
+      "query_id": "OA02",
+      "query": "(fpga OR \"field programmable gate array\" OR \"field-programmable gate array\" OR zynq OR \"soc fpga\" OR \"reconfigurable hardware\" OR \"reconfigurable computing\") AND (\"legged robot\" OR quadruped OR hexapod OR biped OR \"walking robot\" OR locomotion OR \"central pattern generator\")",
+      "request_url": "https://api.openalex.org/works",
+      "http_status": 200,
+      "records_returned": 28,
+      "message": "api_reported_total=28",
+      "executed_utc": "2026-10-16T13:55:23Z"
+    },
+    {
+      "source": "openalex",
+      "query_id": "OA03",
+      "query": "(fpga OR \"field programmable gate array\" OR \"field-programmable gate array\" OR zynq OR \"soc fpga\" OR \"reconfigurable hardware\" OR \"reconfigurable computing\") AND (slam OR \"simultaneous localization and mapping\" OR \"visual odometry\") AND (robot OR robotic)",
+      "request_url": "https://api.openalex.org/works",
+      "http_status": 200,
+      "records_returned": 19,
+      "message": "api_reported_total=19",
+      "executed_utc": "2026-10-16T13:55:25Z"
+    },
+    {
+      "source": "openalex",
+      "query_id": "OA04",
+      "query": "(fpga OR \"field programmable gate array\" OR \"field-programmable gate array\" OR zynq OR \"soc fpga\" OR \"reconfigurable hardware\" OR \"reconfigurable computing\") AND (\"path planning\" OR navigation OR \"motion planning\") AND (robot OR robotic)",
+      "request_url": "https://api.openalex.org/works",
+      "http_status": 200,
+      "records_returned": 62,
+      "message": "api_reported_total=62",
+      "executed_utc": "2026-10-16T13:55:28Z"
+    },
+    {
+      "source": "openalex",
+      "query_id": "OA05",
+      "query": "(fpga OR \"field programmable gate array\" OR \"field-programmable gate array\" OR zynq OR \"soc fpga\" OR \"reconfigurable hardware\" OR \"reconfigurable computing\") AND (localization OR \"state estimation\" OR \"particle filter\" OR \"kalman filter\") AND (robot OR robotic)",
+      "request_url": "https://api.openalex.org/works",
+      "http_status": 200,
+      "records_returned": 51,
+      "message": "api_reported_total=51",
+      "executed_utc": "2026-10-16T13:55:30Z"
+    },
+    {
+      "source": "openalex",
+      "query_id": "OA06",
+      "query": "(fpga OR \"field programmable gate array\" OR \"field-programmable gate array\" OR zynq OR \"soc fpga\" OR \"reconfigurable hardware\" OR \"reconfigurable computing\") AND (ros OR \"robot operating system\" OR middleware) AND (robot OR robotic)",
+      "request_url": "https://api.openalex.org/works",
+      "http_status": 200,
+      "records_returned": 18,
+      "message": "api_reported_total=18",
+      "executed_utc": "2026-10-16T13:55:32Z"
+    },
+    {
+      "source": "openalex",
+      "query_id": "OA07",
+      "query": "(fpga OR \"field programmable gate array\" OR \"field-programmable gate array\" OR zynq OR \"soc fpga\" OR \"reconfigurable hardware\" OR \"reconfigurable computing\") AND (\"motor control\" OR \"fuzzy control\" OR \"pid\" OR \"gait\") AND (robot OR robotic)",
+      "request_url": "https://api.openalex.org/works",
+      "http_status": 200,
+      "records_returned": 44,
+      "message": "api_reported_total=44",
+      "executed_utc": "2026-10-16T13:55:35Z"
+    },
+    {
+      "source": "openalex",
+      "query_id": "OA08",
+      "query": "(fpga OR \"field programmable gate array\" OR \"field-programmable gate array\" OR zynq OR \"soc fpga\" OR \"reconfigurable hardware\" OR \"reconfigurable computing\") AND (accelerator OR \"hardware acceleration\" OR \"hardware/software co-design\") AND (robot OR robotic OR robotics)",
+      "request_url": "https://api.openalex.org/works",
+      "http_status": 200,
+      "records_returned": 125,
+      "message": "api_reported_total=125",
+      "executed_utc": "2026-10-16T13:55:38Z"
+    },
+    {
+      "source": "crossref",
+      "query_id": "CR01",
+      "query": "FPGA mobile robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 300,
+      "message": "api_reported_total=145552; member_allowlist=IEEE|Elsevier|Springer Nature (Springer)|Springer Nature (Nature)|Wiley|Taylor & Francis|Hindawi (Wiley archive)",
+      "executed_utc": "2026-10-16T13:55:46Z"
+    },
+    {
+      "source": "crossref",
+      "query_id": "CR02",
+      "query": "FPGA quadruped legged robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 300,
+      "message": "api_reported_total=74421; member_allowlist=IEEE|Elsevier|Springer Nature (Springer)|Springer Nature (Nature)|Wiley|Taylor & Francis|Hindawi (Wiley archive)",
+      "executed_utc": "2026-10-16T13:55:52Z"
+    },
+    {
+      "source": "crossref",
+      "query_id": "CR03",
+      "query": "FPGA SLAM robot accelerator",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 300,
+      "message": "api_reported_total=82090; member_allowlist=IEEE|Elsevier|Springer Nature (Springer)|Springer Nature (Nature)|Wiley|Taylor & Francis|Hindawi (Wiley archive)",
+      "executed_utc": "2026-10-16T13:55:57Z"
+    },
+    {
+      "source": "crossref",
+      "query_id": "CR04",
+      "query": "FPGA path planning mobile robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 300,
+      "message": "api_reported_total=235311; member_allowlist=IEEE|Elsevier|Springer Nature (Springer)|Springer Nature (Nature)|Wiley|Taylor & Francis|Hindawi (Wiley archive)",
+      "executed_utc": "2026-10-16T13:56:03Z"
+    },
+    {
+      "source": "crossref",
+      "query_id": "CR05",
+      "query": "FPGA robot localization hardware",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 300,
+      "message": "api_reported_total=116271; member_allowlist=IEEE|Elsevier|Springer Nature (Springer)|Springer Nature (Nature)|Wiley|Taylor & Francis|Hindawi (Wiley archive)",
+      "executed_utc": "2026-10-16T13:56:08Z"
+    },
+    {
+      "source": "crossref",
+      "query_id": "CR06",
+      "query": "FPGA robot control reconfigurable",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 300,
+      "message": "api_reported_total=520743; member_allowlist=IEEE|Elsevier|Springer Nature (Springer)|Springer Nature (Nature)|Wiley|Taylor & Francis|Hindawi (Wiley archive)",
+      "executed_utc": "2026-10-16T13:56:14Z"
+    },
+    {
+      "source": "crossref",
+      "query_id": "CR07",
+      "query": "Zynq SoC robot navigation",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 300,
+      "message": "api_reported_total=169515; member_allowlist=IEEE|Elsevier|Springer Nature (Springer)|Springer Nature (Nature)|Wiley|Taylor & Francis|Hindawi (Wiley archive)",
+      "executed_utc": "2026-10-16T13:56:19Z"
+    },
+    {
+      "source": "crossref",
+      "query_id": "CR08",
+      "query": "FPGA central pattern generator robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 300,
+      "message": "api_reported_total=213197; member_allowlist=IEEE|Elsevier|Springer Nature (Springer)|Springer Nature (Nature)|Wiley|Taylor & Francis|Hindawi (Wiley archive)",
+      "executed_utc": "2026-10-16T13:56:24Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT01",
+      "query": "FPGA mobile robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=99942 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:06:35Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT02",
+      "query": "FPGA quadruped robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=56934 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:06:38Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT03",
+      "query": "FPGA legged robot locomotion",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=59699 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:06:42Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT04",
+      "query": "FPGA hexapod robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=56536 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:06:45Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT05",
+      "query": "FPGA SLAM accelerator",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=19237 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:06:49Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT06",
+      "query": "FPGA path planning robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=136005 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:06:52Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT07",
+      "query": "FPGA robot localization",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=86032 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:06:56Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT08",
+      "query": "FPGA robot navigation",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=73101 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:07:00Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT09",
+      "query": "Zynq robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=46945 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:07:04Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT10",
+      "query": "reconfigurable robot control FPGA",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=371826 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:07:08Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT11",
+      "query": "FPGA visual odometry robot",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=111878 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:07:11Z"
+    },
+    {
+      "source": "crossref_title",
+      "query_id": "CT12",
+      "query": "FPGA central pattern generator",
+      "request_url": "https://api.crossref.org/works",
+      "http_status": 200,
+      "records_returned": 200,
+      "message": "relevance_match_count=106837 (not a Boolean total)",
+      "executed_utc": "2026-10-16T14:07:15Z"
+    },
+    {
+      "source": "arxiv",
+      "query_id": "AX01",
+      "query": "all:(FPGA AND \"mobile robot\")",
+      "request_url": "https://export.arxiv.org/api/query?search_query=all%3A%28FPGA+AND+%22mobile+robot%22%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "http_status": 200,
+      "records_returned": 12,
+      "message": "entries_in_feed=17 (window-filtered)",
+      "executed_utc": "2026-10-16T13:56:29Z"
+    },
+    {
+      "source": "arxiv",
+      "query_id": "AX02",
+      "query": "all:(FPGA AND (quadruped OR legged OR hexapod))",
+      "request_url": "https://export.arxiv.org/api/query?search_query=all%3A%28FPGA+AND+%28quadruped+OR+legged+OR+hexapod%29%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "http_status": 200,
+      "records_returned": 2,
+      "message": "entries_in_feed=2 (window-filtered)",
+      "executed_utc": "2026-10-16T13:56:32Z"
+    },
+    {
+      "source": "arxiv",
+      "query_id": "AX03",
+      "query": "all:(FPGA AND SLAM AND robot)",
+      "request_url": "https://export.arxiv.org/api/query?search_query=all%3A%28FPGA+AND+SLAM+AND+robot%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "http_status": 200,
+      "records_returned": 4,
+      "message": "entries_in_feed=4 (window-filtered)",
+      "executed_utc": "2026-10-16T13:56:41Z"
+    },
+    {
+      "source": "arxiv",
+      "query_id": "AX04",
+      "query": "all:(FPGA AND \"path planning\" AND robot)",
+      "request_url": "https://export.arxiv.org/api/query?search_query=all%3A%28FPGA+AND+%22path+planning%22+AND+robot%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "http_status": 200,
+      "records_returned": 2,
+      "message": "entries_in_feed=2 (window-filtered)",
+      "executed_utc": "2026-10-16T13:56:48Z"
+    },
+    {
+      "source": "arxiv",
+      "query_id": "AX05",
+      "query": "cat:cs.RO AND all:(FPGA OR Zynq)",
+      "request_url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+all%3A%28FPGA+OR+Zynq%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "http_status": 200,
+      "records_returned": 63,
+      "message": "entries_in_feed=84 (window-filtered)",
+      "executed_utc": "2026-10-16T13:56:53Z"
+    },
+    {
+      "source": "arxiv",
+      "query_id": "AX06",
+      "query": "cat:eess.SY AND all:(FPGA AND robot)",
+      "request_url": "https://export.arxiv.org/api/query?search_query=cat%3Aeess.SY+AND+all%3A%28FPGA+AND+robot%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "http_status": 200,
+      "records_returned": 3,
+      "message": "entries_in_feed=3 (window-filtered)",
+      "executed_utc": "2026-10-16T13:56:56Z"
+    },
+    {
+      "source": "openaire",
+      "query_id": "OE01",
+      "query": "FPGA mobile robot",
+      "request_url": "https://api.openaire.eu/search/publications?keywords=FPGA+mobile+robot&format=json&size=50&page=1&fromDateAccepted=2020-01-01&toDateAccepted=2026-10-15",
+      "http_status": 200,
+      "records_returned": 50,
+      "message": "api_reported_total=72 (window-filtered)",
+      "executed_utc": "2026-10-16T14:07:48Z"
+    },
+    {
+      "source": "openaire",
+      "query_id": "OE02",
+      "query": "FPGA quadruped",
+      "request_url": "https://api.openaire.eu/search/publications?keywords=FPGA+quadruped&format=json&size=50&page=1&fromDateAccepted=2020-01-01&toDateAccepted=2026-10-15",
+      "http_status": 200,
+      "records_returned": 4,
+      "message": "api_reported_total=4 (window-filtered)",
+      "executed_utc": "2026-10-16T14:08:40Z"
+    },
+    {
+      "source": "openaire",
+      "query_id": "OE03",
+      "query": "FPGA SLAM robot",
+      "request_url": "https://api.openaire.eu/search/publications?keywords=FPGA+SLAM+robot&format=json&size=50&page=1&fromDateAccepted=2020-01-01&toDateAccepted=2026-10-15",
+      "http_status": 200,
+      "records_returned": 22,
+      "message": "api_reported_total=22 (window-filtered)",
+      "executed_utc": "2026-10-16T14:09:12Z"
+    },
+    {
+      "source": "openaire",
+      "query_id": "OE04",
+      "query": "FPGA robot navigation",
+      "request_url": "https://api.openaire.eu/search/publications?keywords=FPGA+robot+navigation&format=json&size=50&page=1&fromDateAccepted=2020-01-01&toDateAccepted=2026-10-15",
+      "http_status": 200,
+      "records_returned": 48,
+      "message": "api_reported_total=48 (window-filtered)",
+      "executed_utc": "2026-10-16T14:09:45Z"
+    },
+    {
+      "source": "dblp",
+      "query_id": "DB01",
+      "query": "FPGA mobile robot",
+      "request_url": "https://dblp.org/search/publ/api?q=FPGA+mobile+robot&format=json&h=100&f=0",
+      "http_status": 202,
+      "records_returned": 0,
+      "message": "failed: <!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" conten",
+      "executed_utc": "2026-10-16T13:57:00Z"
+    },
+    {
+      "source": "dblp",
+      "query_id": "DB02",
+      "query": "FPGA quadruped robot",
+      "request_url": "https://dblp.org/search/publ/api?q=FPGA+quadruped+robot&format=json&h=100&f=0",
+      "http_status": 202,
+      "records_returned": 0,
+      "message": "failed: <!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" conten",
+      "executed_utc": "2026-10-16T13:57:04Z"
+    },
+    {
+      "source": "dblp",
+      "query_id": "DB03",
+      "query": "FPGA SLAM accelerator",
+      "request_url": "https://dblp.org/search/publ/api?q=FPGA+SLAM+accelerator&format=json&h=100&f=0",
+      "http_status": 202,
+      "records_returned": 0,
+      "message": "failed: <!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" conten",
+      "executed_utc": "2026-10-16T13:57:07Z"
+    },
+    {
+      "source": "dblp",
+      "query_id": "DB04",
+      "query": "FPGA path planning robot",
+      "request_url": "https://dblp.org/search/publ/api?q=FPGA+path+planning+robot&format=json&h=100&f=0",
+      "http_status": 202,
+      "records_returned": 0,
+      "message": "failed: <!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" conten",
+      "executed_utc": "2026-10-16T13:57:11Z"
+    },
+    {
+      "source": "dblp",
+      "query_id": "DB05",
+      "query": "FPGA robot localization",
+      "request_url": "https://dblp.org/search/publ/api?q=FPGA+robot+localization&format=json&h=100&f=0",
+      "http_status": 202,
+      "records_returned": 0,
+      "message": "failed: <!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" conten",
+      "executed_utc": "2026-10-16T13:57:14Z"
+    },
+    {
+      "source": "dblp",
+      "query_id": "DB06",
+      "query": "reconfigurable robot locomotion FPGA",
+      "request_url": "https://dblp.org/search/publ/api?q=reconfigurable+robot+locomotion+FPGA&format=json&h=100&f=0",
+      "http_status": 202,
+      "records_returned": 0,
+      "message": "failed: <!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" conten",
+      "executed_utc": "2026-10-16T13:57:18Z"
+    },
+    {
+      "source": "semanticscholar",
+      "query_id": "S201",
+      "query": "FPGA mobile robot navigation",
+      "request_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=FPGA+mobile+robot+navigation&year=2020-2026&limit=100&fields=title%2Cabstract%2Cyear%2CpublicationDate%2CexternalIds%2Cvenue%2CpublicationTypes%2CcitationCount%2Cauthors%2CopenAccessPdf",
+      "http_status": 429,
+      "records_returned": 0,
+      "message": "failed (rate limit or error): {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+      "executed_utc": "2026-10-16T13:58:56Z"
+    },
+    {
+      "source": "semanticscholar",
+      "query_id": "S202",
+      "query": "FPGA quadruped legged robot control",
+      "request_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=FPGA+quadruped+legged+robot+control&year=2020-2026&limit=100&fields=title%2Cabstract%2Cyear%2CpublicationDate%2CexternalIds%2Cvenue%2CpublicationTypes%2CcitationCount%2Cauthors%2CopenAccessPdf",
+      "http_status": 429,
+      "records_returned": 0,
+      "message": "failed (rate limit or error): {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+      "executed_utc": "2026-10-16T14:00:37Z"
+    },
+    {
+      "source": "semanticscholar",
+      "query_id": "S203",
+      "query": "FPGA SLAM accelerator robot",
+      "request_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=FPGA+SLAM+accelerator+robot&year=2020-2026&limit=100&fields=title%2Cabstract%2Cyear%2CpublicationDate%2CexternalIds%2Cvenue%2CpublicationTypes%2CcitationCount%2Cauthors%2CopenAccessPdf",
+      "http_status": 429,
+      "records_returned": 0,
+      "message": "failed (rate limit or error): {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+      "executed_utc": "2026-10-16T14:02:17Z"
+    },
+    {
+      "source": "semanticscholar",
+      "query_id": "S204",
+      "query": "FPGA path planning robot hardware",
+      "request_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=FPGA+path+planning+robot+hardware&year=2020-2026&limit=100&fields=title%2Cabstract%2Cyear%2CpublicationDate%2CexternalIds%2Cvenue%2CpublicationTypes%2CcitationCount%2Cauthors%2CopenAccessPdf",
+      "http_status": 429,
+      "records_returned": 0,
+      "message": "failed (rate limit or error): {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+      "executed_utc": "2026-10-16T14:03:45Z"
+    },
+    {
+      "source": "pubmed",
+      "query_id": "PM01",
+      "query": "(FPGA[Title/Abstract]) AND (robot*[Title/Abstract]) AND (\"2020\"[Date - Publication] : \"2026\"[Date - Publication])",
+      "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28FPGA%5BTitle%2FAbstract%5D%29+AND+%28robot%2A%5BTitle%2FAbstract%5D%29+AND+%28%222020%22%5BDate+-+Publication%5D+%3A+%222026%22%5BDate+-+Publication%5D%29&retmax=100&retmode=json",
+      "http_status": 200,
+      "records_returned": 47,
+      "message": "api_reported_total=47",
+      "executed_utc": "2026-10-16T14:03:54Z"
+    }
+  ],
+  "records_total_with_duplicates": 5480
+}

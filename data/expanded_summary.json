@@ -1,0 +1,45 @@
+{
+  "reports": 156,
+  "families": 144,
+  "original_corpus": 19,
+  "expansion": 137,
+  "read_in_full": 156,
+  "located_only": 0,
+  "evidence_counts": {
+    "E0": 26,
+    "E1": 109,
+    "E2": 4,
+    "E3": 17
+  },
+  "evidence_counts_read": {
+    "E0": 26,
+    "E1": 109,
+    "E2": 4,
+    "E3": 17
+  },
+  "platform_counts": {
+    "Quadruped": 3,
+    "Other legged": 4,
+    "Differential drive": 7,
+    "Transferable": 124,
+    "Other wheeled": 18
+  },
+  "task_counts": {
+    "Control": 32,
+    "Perception": 54,
+    "Localization": 45,
+    "Planning": 19,
+    "Middleware": 6
+  },
+  "physical_reports": 17,
+  "target_physical_reports": 9,
+  "measured_board_power": 13,
+  "target_physical_with_measured_board_power": 0,
+  "public_implementation": 33,
+  "families_with_public_implementation": 32,
+  "score_mean_read": 40.21,
+  "score_mean_located": NaN,
+  "excluded_at_full_text": 11,
+  "search_cutoff": "2026-10-16",
+  "coverage_statement": "Registry search of 16 October 2026 plus the earlier structured discovery; subscription platform exports were not obtained."
+}

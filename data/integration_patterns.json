@@ -1,0 +1,938 @@
+{
+ "10.1016/j.compeleceng.2024.109491": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1016/j.measurement.2024.115867": {
+  "pattern": "Middleware-coupled",
+  "cue": "Robot Operating System",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1016/j.engappai.2025.110159": {
+  "pattern": "Host-attached",
+  "cue": "OpenCL",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.1016/j.eswa.2026.132132": {
+  "pattern": "Middleware-coupled",
+  "cue": "Ros",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/access.2024.3360883": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/icrc64395.2024.10937017": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/tie.2021.3118427": {
+  "pattern": "Hybrid multi-device",
+  "cue": "heterogeneous computing platform",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/tcsii.2023.3283142": {
+  "pattern": "Host-attached",
+  "cue": "PCIe",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.1109/access.2021.3124951": {
+  "pattern": "Middleware-coupled",
+  "cue": "Robot Operating System",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 7
+ },
+ "10.1109/tcsii.2020.3010517": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/access.2020.2973756": {
+  "pattern": "Host-attached",
+  "cue": "host processor",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.1109/tcsii.2021.3108846": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/access.2026.3657371": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/ijcnn60899.2024.10651313": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/tcsii.2022.3198759": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/icfpt52863.2021.9609886": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/ewdts59469.2023.10297049": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/sbr/wre66973.2025.11249585": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/tnsre.2026.3692363": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/tvlsi.2025.3557872": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Cortex-A5",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/tcsi.2025.3585263": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Cortex-A5",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/iceti4t63625.2025.11132109": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/coins51742.2021.9524186": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/mwscas53549.2025.11244578": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/tcsi.2025.3587912": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/tc.2022.3230899": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Jetson",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/primeasia56064.2022.10104021": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/tcsi.2025.3567058": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Jetson",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 9
+ },
+ "10.1109/icmcce51767.2020.00462": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/tencon55691.2022.9977887": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/candarw57323.2022.00057": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/mcsoc60832.2023.00071": {
+  "pattern": "Middleware-coupled",
+  "cue": "Robot Operating System",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/icfpt52863.2021.9609855": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/iros45743.2020.9341602": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/ipdpsw50202.2020.00019": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS ",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 2
+ },
+ "10.1109/iatmsi68868.2026.11465580": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/icesc48915.2020.9155989": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/icwt55831.2022.9935386": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "AXI",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.23919/ccc64809.2025.11179487": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "ZYNQ",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/icicr61203.2024.00041": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/ecie65947.2025.11087057": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS ",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/iemcon53756.2021.9623221": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "ZYNQ",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/tcst.2021.3136616": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 2
+ },
+ "10.1109/access.2024.3466238": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Jetson",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/spec55080.2022.10058252": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/mwscas57524.2023.10405936": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "AXI",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/icfpt52863.2021.9609934": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS ",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/access.2023.3268992": {
+  "pattern": "Middleware-coupled",
+  "cue": "Ros",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 10
+ },
+ "10.1109/access.2022.3232853": {
+  "pattern": "Hybrid multi-device",
+  "cue": "GPU and FPGA",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/isaeece66033.2025.11160038": {
+  "pattern": "Host-attached",
+  "cue": "Opencl",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.1109/les.2022.3218168": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/metrocad51599.2021.00016": {
+  "pattern": "Middleware-coupled",
+  "cue": "robot operating system",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/icmit47780.2020.9047008": {
+  "pattern": "Hybrid multi-device",
+  "cue": "heterogeneous computing platform",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/norcas64408.2024.10752450": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/iscas66217.2026.11562927": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "AXI",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/lars/sbr/wre59448.2023.10333052": {
+  "pattern": "Host-attached",
+  "cue": "OpenCL",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.1109/coolchips61292.2024.10531180": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/candarw51189.2020.00031": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS2",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.23919/date51398.2021.9473983": {
+  "pattern": "Host-attached",
+  "cue": "host CPU",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 2
+ },
+ "10.1109/access.2021.3094962": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/fpl57034.2022.00030": {
+  "pattern": "Host-attached",
+  "cue": "host CPU",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.1109/fpl68686.2025.00041": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Jetson",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/mcsoc67473.2025.00021": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/fccm51124.2021.00015": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Jetson",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/jsen.2023.3345037": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/comp-sif69752.2026.11481949": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/dsd67783.2025.00080": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/access.2024.3440327": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/icdata52997.2021.00036": {
+  "pattern": "Host-attached",
+  "cue": "OpenCL",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.1109/icecs61496.2024.10848970": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/icmre64970.2025.10976268": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/icfpt56656.2022.9974526": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/ieecon68065.2026.11707041": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS2",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/icsi64877.2025.11010041": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/tbcas.2023.3302993": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/tcad.2022.3163629": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/rcar52367.2021.9517380": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/icra57385.2026.11696007": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/tcsi.2022.3190300": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/access.2021.3119061": {
+  "pattern": "Middleware-coupled",
+  "cue": "Robot Operating System",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/tc.2023.3323804": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/jsyst.2020.2990921": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/access.2021.3098856": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/isaect50560.2020.9523699": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/icmcsi64620.2025.10883627": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/icfpt56656.2022.9974251": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/tcsi.2025.3569686": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/iciea51954.2021.9516430": {
+  "pattern": "Middleware-coupled",
+  "cue": "Ros",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/jsen.2022.3146283": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Heterogeneous Multi-Core SoC",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/tcsi.2025.3566090": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/icmre64970.2025.10976307": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/access.2024.3479230": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/iros47612.2022.9981598": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Cortex-A5",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/mlise54096.2021.00026": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/lra.2025.3641090": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/dsd67783.2025.00081": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Jetson",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/tcad.2020.3012864": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Jetson",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/icar65334.2025.11338727": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS2",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.1109/ccdc49329.2020.9164779": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/tcsii.2026.3662664": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "PS and PL",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1109/iscas45731.2020.9181302": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.1109/icfpt52863.2021.9609883": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.3390/app10082699": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.3390/app11041828": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.3390/app12020655": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.3390/app132212401": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS 2",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.3390/chips4010002": {
+  "pattern": "Hybrid multi-device",
+  "cue": "GPU and FPGA",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.3390/electronics9030441": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.3390/electronics10121378": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.3390/electronics10141695": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.3390/electronics11132089": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.3390/electronics13153035": {
+  "pattern": "Hybrid multi-device",
+  "cue": "DPU",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.3390/electronics13173395": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Cortex-A7",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.3390/electronics15081549": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.3390/en13102623": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.3390/mi13071055": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "ZynQ",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 5
+ },
+ "10.1109/tc.2020.2984611": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "AXI",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1007/s00521-022-07220-6": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1007/s00542-023-05525-7": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1007/s11265-022-01766-3": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "AxI",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1007/s11554-025-01650-w": {
+  "pattern": "Host-attached",
+  "cue": "OpenCL",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.1186/s13640-021-00561-7": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1007/s40031-021-00659-6": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.1007/s40747-026-02382-5": {
+  "pattern": "Host-attached",
+  "cue": "offloaded to the FPGA",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 17
+ },
+ "10.1007/s42452-020-2960-4": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.3390/s20143969": {
+  "pattern": "Host-attached",
+  "cue": "OpenCL",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.3390/s20216133": {
+  "pattern": "Middleware-coupled",
+  "cue": "ROS",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.3390/s22197669": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.3390/s22228947": {
+  "pattern": "Middleware-coupled",
+  "cue": "Robot Operating System",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": 1
+ },
+ "10.3390/s23073510": {
+  "pattern": "Host-attached",
+  "cue": "host side",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.3390/s23115097": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.3390/s23239480": {
+  "pattern": "Hybrid multi-device",
+  "cue": "GPU and FPGA",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.3390/s24216986": {
+  "pattern": "Hybrid multi-device",
+  "cue": "Jetson",
+  "meaning": "the fabric shares the work with a GPU or inference engine",
+  "page_estimate": 1
+ },
+ "10.3390/s25092744": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "ZYNQ",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.3390/s26185940": {
+  "pattern": "Host-attached",
+  "cue": "OpenCL",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": 1
+ },
+ "10.3390/technologies8020028": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "Zynq",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": 1
+ },
+ "10.3390/vehicles8020042": {
+  "pattern": "Standalone fabric",
+  "cue": "",
+  "meaning": "the design occupies the fabric alone, with no processor in the data path",
+  "page_estimate": null
+ },
+ "10.1109/AIM43001.2020.9159012": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1109/IJCNN52387.2021.9533960": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1007/s10710-023-09452-4": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1080/00051144.2024.2313904": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1007/s10846-025-02239-y": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1016/j.micpro.2025.105143": {
+  "pattern": "Middleware-coupled",
+  "cue": "from the recorded extraction",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": null
+ },
+ "10.1016/j.ifacol.2023.10.1486": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1016/j.sysarc.2020.101825": {
+  "pattern": "Host-attached",
+  "cue": "from the recorded extraction",
+  "meaning": "a separate host computer drives an attached board",
+  "page_estimate": null
+ },
+ "10.1109/ACCESS.2022.3157822": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1109/ICFPT56656.2022.9974562": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1109/ICFPT52863.2021.9609808": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1016/j.micpro.2022.104655": {
+  "pattern": "Middleware-coupled",
+  "cue": "from the recorded extraction",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": null
+ },
+ "10.1109/TVLSI.2025.3601802": {
+  "pattern": "Middleware-coupled",
+  "cue": "from the recorded extraction",
+  "meaning": "the accelerator is reached through robot middleware",
+  "page_estimate": null
+ },
+ "10.1016/j.procs.2024.05.061": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1109/CAC63892.2024.10864993": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1155/2020/8896386": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1109/TC.2024.3377895": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1109/ACCESS.2020.3012706": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ },
+ "10.1016/j.micpro.2023.104974": {
+  "pattern": "Processor-coupled SoC",
+  "cue": "from the recorded extraction",
+  "meaning": "hardened cores and fabric on one device, joined by an on-chip bus",
+  "page_estimate": null
+ }
+}

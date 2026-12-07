@@ -1,0 +1,23 @@
+{
+  "screening_date": "2026-10-16",
+  "screener": "single reviewer (this session); no second-reviewer audit performed",
+  "level": "title and abstract only; no full text inspected",
+  "records_screened": 188,
+  "decisions": {
+    "background_context": 2,
+    "excluded": 34,
+    "eligible_pending_fulltext": 113,
+    "borderline_fulltext_check": 38,
+    "duplicate_version": 1
+  },
+  "eligible_by_stratum": {
+    "target": 36,
+    "transfer": 77
+  },
+  "undecided": [],
+  "caveats": [
+    "No evidence level and no rubric score is assigned to any record here.",
+    "Family overlap with already assessed reports is noted but not resolved without full texts.",
+    "Borderline records require full text to settle platform, FPGA role or publication type."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "unique": 4028,
+  "records_retrieved_with_duplicates": 5480,
+  "duplicates_removed_by_doi": 1429,
+  "duplicates_removed_by_title": 23,
+  "unique_records_screened": 4028,
+  "stage_outcomes": {
+    "S5_publisher": 112,
+    "S6_retained": 206,
+    "S3_topic_robot": 1048,
+    "S3_topic_fpga": 2533,
+    "S2_record_type": 121,
+    "S4_application": 7,
+    "S1_window": 1
+  },
+  "retained_total": 206,
+  "retained_already_in_ledger": 18,
+  "retained_new_records": 188,
+  "preprint_stratum_topical": 47,
+  "ledger_records_matched_by_search": 21,
+  "screening_date": "2026-10-16",
+  "note": "Automated triage against review_protocol.md. Retained records require human title/abstract and full-text screening before eligibility, evidence level or scoring."
+}
