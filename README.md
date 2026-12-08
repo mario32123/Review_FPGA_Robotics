@@ -10,18 +10,19 @@ This package holds the data behind every count, table, and figure of the survey,
 
 | File or folder | Content |
 |---|---|
+| `SEARCH_QUERIES.md` | Every query of the registry search, with the records that it returned. The article refers to this file instead of printing the queries. |
 | `data/expanded_scores.csv` | The extraction table, with one row per assessed report (156 rows). It gives the evidence level, the rubric credits, the score, the device, and the pages that support each judgment. Start here. |
 | `data/expanded_assessed_studies.json` | The same 156 reports with all extracted fields and a short rationale for each rubric dimension. It also gives the rubric weights and the 11 records excluded after full-text reading, each with its reason. |
 | `data/integration_patterns.json` | The integration pattern of each report, keyed by DOI, with the text cue that decided it. |
 | `data/gap_agenda.csv` | The five research gaps (G1 to G5), with the proposed experiments and metrics. |
-| `data/discovery/native/native_search_log.json` | Every query of the registry search, with the date window, the interface, and the number of records returned. |
+| `data/discovery/native/native_search_log.json` | The same queries in machine-readable form, with the request, the HTTP status, and the time of each one. |
 | `data/discovery/native/prisma_counts.json` | Record counts at each stage of the automated triage. |
 | `data/discovery/native/screening_table.csv` | All 4028 unique records of the registry search, with the triage decision, the stage at which a record left, and the reason. |
 | `data/native_screening_decisions.csv` | The title-and-abstract screening decision, with a note, for the 188 new records kept by the triage. |
 | `data/native_screening_summary.json` | Totals of that screening. |
 | `data/expansion_intake.json` | The identity check of each full text: the DOI found inside the document, the page count, and the SHA-256 hash. |
 | `data/expanded_summary.json` | Summary counts written by the analysis script. |
-| `scripts/` | The four scripts that produce the tables and figures. |
+| `scripts/` | The four scripts that produce the tables, the figures, and `SEARCH_QUERIES.md`. |
 | `output/tables/` | The LaTeX tables, as the scripts produce them. |
 | `output/figures/` | The figures, as the scripts produce them, in PDF and PNG. |
 
@@ -63,7 +64,7 @@ Demonstrated deployment earns 10 points per evidence level, up to 40. The other 
 
 ## Search
 
-The registry search ran on 16 October 2026 on six public interfaces: OpenAlex, Crossref (bibliographic field), Crossref (title field), arXiv, OpenAIRE, and PubMed. DBLP and Semantic Scholar failed, and the article reports these failures. The publication window is 1 January 2020 to 15 October 2026. The 19 reports with `S` identifiers come from an earlier structured search of publisher platforms, which the article describes.
+The registry search ran on 16 October 2026 on six public interfaces: OpenAlex, Crossref (bibliographic field), Crossref (title field), arXiv, OpenAIRE, and PubMed. DBLP and Semantic Scholar failed, and the article reports these failures. `SEARCH_QUERIES.md` lists every query. The publication window is 1 January 2020 to 15 October 2026. The 19 reports with `S` identifiers come from an earlier structured search of publisher platforms, which the article describes.
 
 ## How to reproduce the tables and figures
 
@@ -74,10 +75,10 @@ python -m pip install -r requirements.txt
 python scripts/analyze_expanded.py
 python scripts/plot_search_flow.py
 python scripts/plot_architecture.py
-python scripts/build_query_appendix.py
+python scripts/build_search_queries.py
 ```
 
-The first script must run first, because the second one reads the summary that it writes. The scripts write into `output/`. With Python 3.8.3, NumPy 1.24.3, and Matplotlib 3.7.3, they reproduce the files in `output/` exactly.
+The first script must run first, because the second one reads the summary that it writes. The first three scripts write into `output/`, and the last one writes `SEARCH_QUERIES.md`. With Python 3.8.3, NumPy 1.24.3, and Matplotlib 3.7.3, they reproduce the files in `output/` exactly.
 
 | Output | Item in the article |
 |---|---|
@@ -92,7 +93,6 @@ The first script must run first, because the second one reads the summary that i
 | `tables/function_*.tex` | Every report, by function (split into parts in the article to fit one column) |
 | `tables/physical_table.tex` | Reports with a physical robot (E3) or a simulated plant (E2) in the loop |
 | `tables/gap_table.tex` | Research agenda |
-| `tables/query_table.tex` | Queries of the registry search (Appendix) |
 | `tables/counts.tex` | Numbers quoted in the text |
 
 The files `figures/evidence_map` and `tables/coverage_table.tex` are extra views of the same data and do not appear in the article.
